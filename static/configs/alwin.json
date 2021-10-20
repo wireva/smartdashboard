@@ -24,8 +24,18 @@
           "suffix": null
         },
         {
+          "label": "Licht Regal vorne",
+          "item_name": "leadeskrgb_white",
+          "suffix": null
+        },
+        {
           "label": "RGB Schreibtisch",
           "item_name": "leadeskrgb_Farbe",
+          "suffix": null
+        },
+        {
+          "label": "RGB Regal",
+          "item_name": "lea_unendlichkeitsspiegel_color",
           "suffix": null
         }
       ]
