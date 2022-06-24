@@ -5,12 +5,6 @@
             "refresh": 5,
             "rows": 3,
             "columns": 3,
-            "background_color": "#000",
-            "background_image": "",
-            "box_color": "rgba(25,25,25,1)",
-            "border_color": "rgba(255,150,25,0.9)",
-            "active_color": "rgba(255,150,25,0.9)",
-            "border_width": "0.1rem",
             "items": [
                 {
                     "label": "Produktion",
