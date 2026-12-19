@@ -101,6 +101,7 @@ export default function Dashboard() {
 
     if ("wakeLock" in navigator) {
       setInterval(()=>{
+        // @ts-ignore
         navigator.wakeLock.request("screen");
       }, 10000);
     }
