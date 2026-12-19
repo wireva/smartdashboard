@@ -88,7 +88,7 @@ export default function Dashboard() {
   }
 
   useEffect(() => {
-    let intervalId: NodeJS.Timer
+    let intervalId: NodeJS.Timeout
     loadConfig().then((c) => {
       loadAllItems(c)
       if (c.ping_url) {
