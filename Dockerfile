@@ -2,7 +2,7 @@ FROM node:18 as builder
 
 WORKDIR /build
 
-RUN npm i -g pnpm@8.15
+RUN npm i -g pnpm@12.14
 
 COPY package.json pnpm-lock.yaml ./
 RUN pnpm install --frozen-lockfile
