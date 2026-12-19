@@ -99,6 +99,12 @@ export default function Dashboard() {
       }
     })
 
+    if ("wakeLock" in navigator) {
+      setInterval(()=>{
+        navigator.wakeLock.request("screen");
+      }, 10000);
+    }
+
     let eventUrl = `${appSettingsStore.restApiUrl}/events`
     let evtSource = new EventSource(eventUrl)
     var evtSourceErrorHandler = function(event: any) {
