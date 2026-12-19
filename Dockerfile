@@ -5,7 +5,7 @@ WORKDIR /build
 RUN npm i -g pnpm@12.14
 
 COPY package.json pnpm-lock.yaml ./
-RUN pnpm install --frozen-lockfile
+RUN pnpm approve-builds esbuild && pnpm install --frozen-lockfile
 
 ADD . .
 
