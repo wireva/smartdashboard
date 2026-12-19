@@ -40,4 +40,4 @@ jobs:
         context: .
         file: Dockerfile
         push: true
-        tags: ghcr.io/wireva/smartdashboard:latest,ghcr.io/wir3va/smartdashboard:${{steps.get_version.outputs.version}}
+        tags: ghcr.io/wireva/smartdashboard:latest,ghcr.io/wireva/smartdashboard:${{steps.get_version.outputs.version}}
