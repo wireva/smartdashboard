@@ -108,10 +108,13 @@ export default function Dashboard() {
           txt = "Reconnecting..."
           break
         case EventSource.CLOSED:
-          txt = "Reinitializing..."
-          evtSource = new EventSource(eventUrl)
-          evtSource.onerror = evtSourceErrorHandler
-          break
+          setTimeout(()=>{
+            txt = "Reinitializing..."
+            evtSource = new EventSource(eventUrl)
+            evtSource.onerror = evtSourceErrorHandler
+          }, 5000)
+
+          break;
       }
       console.log(txt)
     }
